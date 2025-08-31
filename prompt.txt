@@ -1,0 +1,33 @@
+Trading Dashboard
+Refresh All
+AAPL
+Load Stock
+
+1 Month
+Load Chart
+Stop Live
+Stock Information
+Apple Inc. (AAPL)
+232.14 (-0.18%)
+Open
+232.56
+Day High
+233.36
+Day Low
+231.37
+Volume
+39.247.569
+Price Chart
+Timeframe: 1 Month
+Error: Failed to fetch historical data for symbol AAPL: Validation called with invalid options
+Live updates active - Last updated: 10.27.49
+Trade Decision
+Final Decision
+HOLD
+Confidence: 10.5%
+Reason: Risk assessment complete. Volatility: 1.69%
+Generated: 31/08/2025, 10.27.14
+Agent Performance
+Agent performance data will appear here after loading.
+please read all the algorithm and use @README.md please make the agents to have more so the analysis becomes more and more accurate, it's still not enough, more analysis more agents more algorithm
+please read all the algorithm and use @README.md please make the agents to have more so the analysis becomes more and more accurate, it's still not enough, more analysis more agents more algorithm
